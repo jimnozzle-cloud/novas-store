@@ -1,16 +1,20 @@
 ---
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/Hero.jsx";
+import ProductShowcase from "../components/ProductShowcase.jsx";
+import TechnologySection from "../components/TechnologySection.jsx";
+import ProductExperience from "../components/ProductExperience.jsx";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout>
+  <main>
+    <Hero client:load />
+    <ProductShowcase client:visible />
+    <TechnologySection client:visible />
+<ProductExperience client:visible />
+    <footer id="about">
+      <a href="/" class="logo">NOVA<span>.</span></a>
+      <p>Beyond the ordinary. © 2026 NOVA.</p>
+    </footer>
+  </main>
+</Layout>
